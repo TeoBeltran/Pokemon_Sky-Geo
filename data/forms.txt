@@ -13,8 +13,6 @@
 #   Abilities=...      (opcional)
 #   HiddenAbility=...  (opcional)
 # Solo hace falta poner lo que CAMBIA respecto de la forma base.
-#
-# Las formas que se llamen "Ancestral" no se muestran en la web (solo el aviso).
 #==============================================================================
 
 #------------------------------ HYDROXY ---------------------------------------
@@ -64,3 +62,131 @@ BaseStats=80,100,90,80,100,90
 [PUNIX,8]
 # Frutilla Vainilla
 BaseStats=80,90,95,80,100,95
+
+#------------------------------ VERMITHIEF ------------------------------------
+[VERMITHIEF,1]
+# Ancestral
+BaseStats=78,70,113,115,123,135
+Abilities=PUNKROCK
+HiddenAbility=
+
+#------------------------------ THUNDOATIX ------------------------------------
+[THUNDOATIX,1]
+# Ancestral
+Type2=PSYCHIC
+BaseStats=76,84,106,108,152,108
+Abilities=MAGICBOUNCE
+HiddenAbility=
+
+#------------------------------ AUSTREEL --------------------------------------
+[AUSTREEL,1]
+# Ancestral
+BaseStats=110,77,140,60,110,138
+Abilities=PUNKROCK
+HiddenAbility=
+
+#------------------------------ THYNATCH --------------------------------------
+[THYNATCH,1]
+# Ancestral
+BaseStats=78,155,95,126,71,100
+Abilities=INTIMIDATE
+HiddenAbility=
+
+#------------------------------ HEFATSYRO -------------------------------------
+[HEFATSYRO,1]
+# Ancestral
+BaseStats=84,145,162,52,75,116
+Abilities=IRONFIST
+HiddenAbility=
+
+#------------------------------ ANOXIUM ---------------------------------------
+[ANOXIUM,1]
+# Ancestral
+Type2=DRAGON
+BaseStats=79,63,93,155,138,105
+Abilities=MERCILESS
+HiddenAbility=
+
+#------------------------------ JACARTINA -------------------------------------
+[JACARTINA,1]
+# Ancestral
+Type1=GRASS
+BaseStats=119,58,118,51,112,122
+Abilities=FLORASINTESYS
+HiddenAbility=
+
+#------------------------------ BEGTLOC ---------------------------------------
+[BEGTLOC,1]
+# Ancestral
+BaseStats=70,105,160,15,95,105
+Abilities=STRONGJAW
+HiddenAbility=
+
+#------------------------------ EXTINDILO -------------------------------------
+[EXTINDILO,1]
+# Ancestral
+BaseStats=90,55,75,115,125,100
+Abilities=INTIMIDATE
+HiddenAbility=
+
+#------------------------------ DANCEIGO --------------------------------------
+[DANCEIGO,1]
+# Ancestral
+BaseStats=71,160,130,112,60,80
+Abilities=QUEENLYMAJESTY
+HiddenAbility=
+
+#------------------------------ KRAISHE ---------------------------------------
+[KRAISHE,1]
+# Forma Enojada
+BaseStats=45,92,65,130,120,105
+
+#------------------------------ SEVSON ----------------------------------------
+[SEVSON,1]
+# Salvaje
+BaseStats=45,120,105,130,92,65
+
+#------------------------------ CAPUGOL ---------------------------------------
+[CAPUGOL,1]
+# Delantero
+Type2=ICE
+BaseStats=80,120,57,123,63,57
+Abilities=SUPERLUCK
+HiddenAbility=INTIMIDATE,ANGERSHELL
+
+[CAPUGOL,2]
+# Defensa
+Type2=STEEL
+BaseStats=80,70,107,78,59,106
+Abilities=SUPERLUCK
+HiddenAbility=INTIMIDATE,ANGERSHELL
+
+[CAPUGOL,3]
+# Arquero
+Type2=ROCK
+BaseStats=80,98,112,39,58,113
+Abilities=SUPERLUCK
+HiddenAbility=INTIMIDATE,ANGERSHELL
+
+
+#------------------------------ FOWLIVOR --------------------------------------
+[FOWLIVOR,1]
+# Forma 1
+Type2=FIRE
+BaseStats=95,52,113,39,87,114
+Abilities=FLAMEBODY
+HiddenAbility=GALEWINGS,SWIFTSWIM
+
+[FOWLIVOR,2]
+# Forma 2
+Type2=GRASS
+BaseStats=95,52,71,94,112,76
+Abilities=FLAMEBODY
+HiddenAbility=GALEWINGS,SWIFTSWIM
+
+[FOWLIVOR,3]
+# Forma 3
+Type2=WATER
+BaseStats=95,112,77,94,52,70
+Abilities=FLAMEBODY
+HiddenAbility=GALEWINGS,SWIFTSWIM

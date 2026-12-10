@@ -7,7 +7,7 @@
 /* Rutas del proyecto (relativas a index.html) */
 const GRAPHICS = "graphics";
 const DATA_FILES = {
-  pokemon:   "data/pokemon-Arg.txt",
+  pokemon:   "data/pokemon.txt",
   moves:     "data/moves.txt",
   abilities: "data/abilities.txt",
   tm:        "data/tm.txt",
@@ -105,8 +105,6 @@ function parseForms(raw){
   if (names.length < 2 && !names[0]) return [];
   return names.map((name,n)=>({n, name: name || (n === 0 ? "Normal" : `Forma ${n}`)}));
 }
-/* Las formas "Ancestral" son secretas: no se muestran, solo se avisa que existen */
-const isSecretForm = x => /ancestral/i.test(x.name);
 
 /* ---------- forms.txt ----------
    [ESPECIE,forma]  ->  Type1= / Type2= / BaseStats= (mismo orden que pokemon.txt) / Abilities= / HiddenAbility=
@@ -665,9 +663,7 @@ function renderDetail(id, formN){
     next ? el("button",{class:"navbtn",onclick:()=>go(next.id),title:"Siguiente (→)"}, el("span",null,"#"+pad(next.id)+" "+next.name), iconEl(next.id), "›") : null
   );
 
-  const allForms = parseForms(f.FormNames);
-  const hasSecret = allForms.some(isSecretForm);
-  const forms = allForms.filter(x => !isSecretForm(x));
+  const forms = parseForms(f.FormNames);
   let form = forms.some(x=>x.n===formN) ? formN : 0;
   const V = formView(p, form);
   const c1 = typeInfo(V.types[0])[1], c2 = typeInfo(V.types[1]||V.types[0])[1];
@@ -703,7 +699,6 @@ function renderDetail(id, formN){
     formLbl,
     f.Kind ? el("div",{class:"kind"}, "Pokémon "+f.Kind) : null,
     el("div",{class:"types"}, V.types.map(t=>typeBadge(t,true))),
-    hasSecret ? el("div",{class:"secret-form",title:"Forma secreta"}, "✧ Tiene forma ancestral") : null,
     formPicker,
     fr,
     el("div",{class:"shiny-toggle"}, el("label",{class:"switch"}, chk, el("span",{class:"knob"}), "✦ Ver shiny"))

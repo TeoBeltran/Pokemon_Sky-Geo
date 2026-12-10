@@ -1786,7 +1786,7 @@ EffortPoints=1,0,0,0,0,0
 Rareness=60
 Happiness=70
 Abilities=TORMENTO
-Moves=1,WATERGUN,1,LICK,6,HELPINGHAND,9,FEINTATTACK,14,CURSE,15,NIGHTSHADE,17,AQUARING,22,TEARFULLOOK,25,TAKEDOWN,29,DIVE,32,SHADOWBALL,36,AQUATAIL,36,DARKPULSE,41,DOUBLEEDGE,46,SOAK,47,NIGHTMARE,49,ENDEAVOR,54,HYDROPUMP
+Moves=1,LICK,1,WATERGUN,6,METALSOUND,9,SNARL,12,CURSE,15,NIGHTSHADE,18,AQUARING,22,ROUND,25,WATERPULSE,28,TEARFULLOOK,32,DARKPULSE,36,SCALD,40,SHADOWBALL,44,NIGHTMARE,49,ENDEAVOR,54,HYDROPUMP
 EggMoves=ACIDARMOR,CONFUSERAY,CONSTRICT,MIST,PAINSPLIT
 Compatibility=Water2
 StepsToHatch=4096
@@ -1930,7 +1930,7 @@ BaseEXP=183
 EffortPoints=0,0,2,0,0,0
 Rareness=140
 Happiness=40
-Abilities=STURDY,SWIFTSWIM
+Abilities=DRYSKIN,SWIFTSWIM
 HiddenAbility=ROCKHEAD
 Moves=1,MUDSPORT,1,HARDEN,1,WATERGUN,1,TACKLE,6,ENDURE,6,MUDSPORT,10,RAGEAGUA,15,ROCKTOMB,21,YAWN,26,FLIPTURN,29,TAKEDOWN,32,BODYPRESS,34,WIDEGUARD,38,IRONHEAD,40,REST,42,SNORE,44,SLEEPTALK,46,WAVECRASH,50,DOUBLEEDGE,56,HEADSMASH
 Compatibility=Fairy
@@ -2017,7 +2017,7 @@ Rareness=100
 Happiness=0
 Abilities=CURSEDBODY,STURDY
 HiddenAbility=MAGICGUARD
-Moves=1,MINIMIZE,1,SMACKDOWN,4,ASTONISH,8,GUST,10,RECUERDOF,13,ROCKBLAST,16,SNARL,18,CONSTRICT,20,OMINOUSWIND,22,HEX,24,ANCIENTPOWER,26,HEX,28,SKYDROP,31,SHADOWBALL,35,AMNESIA,40,DARKPULSE,43,POWERGEM,43,EXPLOSION
+Moves=1,MINIMIZE,1,SMACKDOWN,1,MITADANCESTRAL,4,ASTONISH,8,GUST,10,RECUERDOF,13,ROCKBLAST,16,SNARL,18,CONSTRICT,20,OMINOUSWIND,22,HEX,24,ANCIENTPOWER,26,HEX,28,SKYDROP,31,SHADOWBALL,35,AMNESIA,40,DARKPULSE,43,POWERGEM,43,EXPLOSION
 Compatibility=Fairy
 StepsToHatch=5355
 Height=0.4
@@ -2027,6 +2027,7 @@ Habitat=Urban
 RegionalNumbers=135
 Kind=Mulita Extinta
 Pokedex=Originalmente son trozos de lapida que contienen parte de la escencia de sus dueños, los mismos son tranquilos pese a su apariencia tetrica.
+FormNames=BASE,ANCESTRAL
 BattlerPlayerY=-1
 BattlerEnemyY=22
 BattlerAltitude=0
@@ -2433,7 +2434,7 @@ BaseStats=70,82,88,25,102,118
 GenderRate=Female75Percent
 GrowthRate=Parabolic
 BaseEXP=207
-EffortPoints=0,0,0,0,1,1
+EffortPoints=0,0,0,0,0,2
 Rareness=45
 Happiness=75
 Abilities=SHADOWTAG
@@ -2447,6 +2448,7 @@ Color=Brown
 RegionalNumbers=92
 Kind=Ave Bruja
 Pokedex=Se camufla como ramas par asi, poder tomar a sus presas por sorpresa.
+FormNames=
 BattlerPlayerY=-1
 BattlerEnemyY=10
 BattlerAltitude=0
@@ -2702,6 +2704,14 @@ BattlerPlayerY=-8
 BattlerEnemyY=16
 BattlerAltitude=0
 Evolutions=CEILE,Level,14
+
+
+
+
+
+
+
+
 [97]
 Name=Ceile
 InternalName=CEILE
@@ -2897,14 +2907,6 @@ BattlerPlayerY=-1
 BattlerEnemyY=9
 BattlerAltitude=0
 Evolutions=
-
-
-
-
-
-
-
-
 [104]
 Name=Wilch
 InternalName=WILCH
@@ -3134,7 +3136,7 @@ BaseEXP=175
 EffortPoints=0,0,0,0,2,0
 Rareness=45
 Happiness=75
-Abilities=MAGICIAN,MAGICGUARD
+Abilities=TRICKROOMCITO,MAGICGUARD
 HiddenAbility=PSYCHICSURGE
 Moves=1,TAUNT,1,CONFUSION,4,FORESIGHT,8,HEALBLOCK,11,MIRACLEEYE,15,PSYBEAM,18,KNOCKOFF,22,HIDDENPOWER,25,SNARL,29,FLATTER,32,FUTURESIGHT,36,PSYCHUP,39,PSYCHIC,43,CALMMIND,46,DARKPULSE,50,POWERSPLIT,50,GUARDSPLIT,53,SYNCHRONOISE,56,WONDERROOM,59,NASTYPLOT
 Compatibility=Amorphous,Monster
@@ -3253,10 +3255,11 @@ Color=Yellow
 RegionalNumbers=68
 Kind=Ángel
 Pokedex=No hay forma de saber de donde vienen. Por algun extraño motivo pueden nacer con temperaturas distintas. Solo los calidos pueden volar.
+FormNames=CALIDA,FRIA
 BattlerPlayerY=-1
 BattlerEnemyY=26
 BattlerAltitude=0
-Evolutions=AURIEL,Level,24,LUCIFALL,HasMove,CRUSHCLAW
+Evolutions=AURIEL,LevelForm0,24,LUCIFALL,LevelForm1,24
 [117]
 Name=Auriel
 InternalName=AURIEL
@@ -3391,7 +3394,7 @@ FormNames=Menta,Vainilla,Frutilla
 BattlerPlayerY=-1
 BattlerEnemyY=17
 BattlerAltitude=0
-Evolutions=PUNIX,HasInParty,COPIE
+Evolutions=
 [122]
 Name=Punix
 InternalName=PUNIX
@@ -3414,7 +3417,7 @@ Color=White
 RegionalNumbers=138
 Kind=Hada nieve
 Pokedex=La union de dos Copie forman a un nuevo pokemon que puede variar su aspecto y... sabor? Se cree que pueden mover el invierno a otros lados del mundo.
-FormNames=doble menta,menta vainilla,menta frutilla,vainilla doble,vainilla menta,vainilla frutilla,frutilla doble,frutilla menta,frutilla vainilla
+FormNames=doble menta,menta vainilla,menta frutilla,vainilla doble,vainilla menta,vainilla frutilla,frutilla doble,frutilla menta,frutilla vainilla,TRIPLETE
 BattlerPlayerY=-1
 BattlerEnemyY=18
 BattlerAltitude=0
