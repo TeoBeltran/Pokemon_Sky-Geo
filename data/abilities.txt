@@ -327,3 +327,5 @@
 324,TORMENTO,Tormento,"Durante la lluvia o con mas de la mitad de vida accede a su forma Engualichada, aumentando enormemente su poder."
 325,ESTIRPESALVAJE,Estirpe Salvaje,"Durante la noche o con mas de la mitad de vida accede a su forma salvaje, aumentando enormemente su poder."
 326,ALMAVILLERA,Alma Villera,"Aumenta el poder de los ataques de tipo Lucha de sus aliados."
+327,TRICKROOMCITO,Trickroomsito,"el usuario altera las dimensiones con su sola presencia."
+328,RESENTIDO,Resentido,"Aumenta el Ataque si los ataques del oponente le reducen los PS a la mitad."

@@ -367,7 +367,7 @@
 366,TM79,MT79,MT79s,4,0,"Ataque con aire helado. Siempre resulta en un golpe crÃ­tico.",3,0,0,FROSTBREATH
 367,TM80,MT80,MT80s,4,0,"Lanza grandes pedruscos. Puede hacer retroceder al objetivo.",3,0,0,ROCKSLIDE
 368,TM81,MT81,MT81s,4,0,"Cruza las guadaÃ±as o las garras para atacar al objetivo como si fueran unas tijeras.",3,0,0,XSCISSOR
-369,TM82,MT82,MT82s,4,0,"Ataca al objetivo y lo obliga a cambiarse por otro PokÃ©mon. Si es uno salvaje, acaba el combate.",3,0,0,DRAGONTAIL
+369,TM82,MT82,MT82s,4,6000,"Ataca al objetivo y lo obliga a cambiarse por otro PokÃ©mon. Si es uno salvaje, acaba el combate.",3,0,0,DRAGONTAIL
 370,TM83,MT83,MT83s,4,0,"Oprime al enemigo de cuatro a cinco turnos, durante los cuales no podrÃ¡ huir.",3,0,0,INFESTATION
 371,TM84,MT84,MT84s,4,0,"Pincha al objetivo con un tentÃ¡culo o brazo envenenado. Puede llegar a envenenar al objetivo.",3,0,0,POISONJAB
 372,TM85,MT85,MT85s,4,0,"Restaura al usuario la mitad del daÃ±o causado a un objetivo dormido.",3,0,0,DREAMEATER
@@ -847,7 +847,7 @@
 845,TM117,MT117,MT117s,4,0,"Puede confundir al enemigo.",3,0,0,WATERPULSE
 846,TM118,MT118,MT118s,4,3000,"Puede bajar la Defensa Especial del enemigo.",3,0,0,EARTHPOWER
 847,TM119,MT119,MT119s,4,0,"Este ataque nunca falla.",3,0,0,SHOCKWAVE
-848,TM120,MT120,MT120s,4,0,"Duplica su potencia si el enemigo tiene una condiciÃ³n de estado.",3,0,0,HEX
+848,TM120,MT120,MT120s,4,7000,"Duplica su potencia si el enemigo tiene una condiciÃ³n de estado.",3,0,0,HEX
 849,TM121,MT121,MT121s,4,3000,"DaÃ±a al enemigo o restaura los PS de un aliado.",3,0,0,POLLENPUFF
 850,TM122,MT122,MT122s,4,3000,"Puede bajar la Defensa del enemigo.",3,0,0,CRUNCH
 851,TM123,MT123,MT123s,4,0,"Absorbe la mitad del daÃ±o hecho para restaurar PS.",3,0,0,DRAININGKISS
@@ -862,13 +862,73 @@
 860,TM131,MT131,MT131s,4,0,"El usuario cubre sus pies con hielo y ataca haciendo piruetas.",3,0,0,ICESPINNER
 861,TM132,MT132,MT132s,4,0,"El usuario ataca brincando hacia el enemigo. Esto tambiÃ©n reduce la Velocidad del enemigo.",3,0,0,POUNCE
 862,TM133,MT133,MT133s,4,0,"Ataca repentinamente saliendo de la hierba alta. Esto tambiÃ©n aumenta la Velocidad del usuario.",3,0,0,TRAILBLAZE
-863,DANZAANCESTRAL,Danza Ancestral,Danza Ancestrales,4,0,"Enseña a danceigo Danza Ancestral",4,0,0,DANZAANCESTRAL
-864,ESPINAANCESTRAL,Espina Ancestral,Espina Ancestral,4,0,"enseña Espina Ancestral a Austreel",4,0,0,ESPINAANCESTRAL
-865,CUPULAANCESTRAL,Cupula Ancestral,Cupula Ancestral,4,0,"Enseña Cupula Ancestral a Thundoatix.",4,0,0,CUPULAANCESTRAL
-866,GANCHOANCESTRAL,Gancho Ancestral,Gancho Ancestral,4,0,"Enseña Gancho Ancestral a Vermithief",4,0,0,GANCHOANCESTRAL
-867,SENTIDOANCESTRAL,Sentido Ancestral,Sentido Ancestral,4,0,"Enseña Sentido Ancestral a las evoluciones de Quadespin.",4,0,0,SENTIDOANCESTRAL
-868,CAÑONANCESTRAL,Cañon Ancestral,Cañon Ancestral,4,0,"Enseña Cañon Ancestral a pixcrosita.",4,0,0,CAÑONANCESTRAL
-869,BANDERAANCESTRAL,Bandera Ancestral,Bandera Ancestral,4,0,"Enseña Bandera Ancestral a Flamalina.",4,0,0,BANDERAANCESTRAL
-870,FLORECIMIENTOANCESTRAL,Florecimiento Ancestral,Florecimiento Ancestral,4,0,"Enseña Florecimiento Ancestral a Thynatch.",4,0,0,FLORECIMIENTOANCESTRAL
-871,PUÑETAZOANCESTRAL,Puñetazo Ancestral,Puñetazo Ancestral,4,0,"Enseña Puñetazo Ancestral a Hefatsyro.",4,0,0,PUÑETAZOANCESTRAL
-872,CONOCOMBINADO,Cono combinado,Conos combinados,1,5000,"cono de helado, al poner dos copies adentro estos evolucionan",1,0,0,
+872,CONOCOMBINADO,Cono combinado,Conos combinados,1,5000,"cono de helado, al poner dos copies adentro estos evolucionan",2,0,0,
+873,TM134,MT134,MT134s,4,0,"Violenta embestida con cuernos imponentes.",3,0,0,MEGAHORN
+874,TM135,MT135,MT135s,4,0,"Coloca una red pegajosa alrededor del equipo rival, haciendo que baje la Velocidad de cualquier Pokémon adversario que entre al combate.",3,0,0,STICKYWEB
+875,TM136,MT136,MT136s,4,0,"Danza mística que sube el Ataque Especial, la Defensa Especial y la Velocidad.",3,0,0,QUIVERDANCE
+876,TM137,MT137,MT137s,4,0,"Estimula su cerebro pensando en cosas malas. Aumenta considerablemente el Ataque Especial.",3,0,0,NASTYPLOT
+877,TM138,MT138,MT138s,4,0,"Ataca de dos a tres turnos y acaba confundiendo al agresor.",3,0,0,OUTRAGE
+878,TM139,MT139,MT139s,4,0,"Hace que grandes cometas caigan del cielo. Baja mucho el Ataque Especial de quien lo usa.",3,0,0,DRACOMETEOR
+879,TM140,MT140,MT140s,4,0,"Danza mística que sube el Ataque y la Velocidad.",3,0,0,DRAGONDANCE
+880,TM141,MT141,MT141s,4,0,"Durante cinco turnos, crea un campo eléctrico en el terreno de combate que impide dormirse a los Pokémon que estén en contacto con el suelo.",3,0,0,ELECTRICTERRAIN
+881,TM142,MT142,MT142s,4,0,"Cubre de niebla el terreno de combate durante cinco turnos. Los Pokémon que estén en el suelo no se ven afectados por cambios de estado.",3,0,0,MISTYTERRAIN
+882,TM143,MT143,MT143s,4,0,"Restaura PS del usuario. La cantidad varía según el tiempo que haga.",3,0,0,MOONLIGHT
+883,TM144,MT144,MT144s,4,0,"Lucha abiertamente contra el rival sin defenderse. También reduce la Defensa y la Def. Esp. del usuario.",3,0,0,CLOSECOMBAT
+884,TM145,MT145,MT145s,4,4000,"Gira los puños y libera una onda de vacío contra el objetivo. Este movimiento siempre va primero.",3,0,0,VACUUMWAVE
+885,TM146,MT146,MT146s,4,0,"El Pokémon se cubre de llamas y carga contra el objetivo, aunque él también recibe daños.",3,0,0,FLAREBLITZ
+886,TM147,MT147,MT147s,4,0,"Pliega sus alas y ataca con un vuelo rasante. El Pokémon que lo usa también resulta dañado.",3,0,0,BRAVEBIRD
+887,TM148,MT148,MT148s,4,0,"Ataca con una hoja de aire que incluso corta el cielo. También puede hacer retroceder al objetivo.",3,0,0,AIRSLASH
+888,TM149,MT149,MT149s,4,0,"Potente viento que barre el Reflejo o Pantalla de Luz del objetivo y puede reducir su Evasión.",3,0,0,DEFOG
+889,TM150,MT150,MT150s,4,0,"Crea un fuerte remolino que aumenta la Velocidad de los Pokémon de tu equipo durante cuatro turnos.",3,0,0,TAILWIND
+890,TM151,MT151,MT151s,4,0,"Puñetazo ineludible procedente de las sombras.",3,0,0,SHADOWPUNCH
+891,TM152,MT152,MT152s,4,0,"El usuario ataca utilizando el objeto que lleva el rival. Si no tiene ninguno equipado, el movimiento falla.",3,0,0,POLTERGEIST
+892,TM153,MT153,MT153s,4,0,"Rayo siniestro que confunde al objetivo.",3,0,0,CONFUSERAY
+893,TM154,MT154,MT154s,4,0,"Un movimiento que tiene efectos distintos si el usuario es de tipo Fantasma o no.",3,0,0,CURSE
+894,TM155,MT155,MT155s,4,0,"Acuchilla con una hoja fina. Suele dar un golpe crítico.",3,0,0,LEAFBLADE
+895,TM156,MT156,MT156s,4,0,"Arremete contra el rival con su robusto cuerpo. El agresor también sufre bastante daño.",3,0,0,WOODHAMMER
+896,TM157,MT157,MT157s,4,0,"Planta semillas que absorben PS para recuperar la salud del usuario en cada turno.",3,0,0,LEECHSEED
+897,TM158,MT158,MT158s,4,0,"Convierte el terreno de combate en un campo de hierba durante cinco turnos. Los Pokémon que estén en el suelo recuperan PS en cada turno.",3,0,0,GRASSYTERRAIN
+898,TM159,MT159,MT159s,4,0,"Esparce polvo que duerme al objetivo.",3,0,0,SLEEPPOWDER
+899,TM160,MT160,MT160s,4,0,"Esparce púas en el equipo rival. Las púas hieren a los Pokémon rivales que entran en combate.",3,0,0,SPIKES
+900,TM161,MT161,MT161s,4,0,"Reduce el daño de los ataques físicos y especiales que ejecuta el rival durante cinco turnos. Solo puede usarse cuando está granizando.",3,0,0,AURORAVEIL
+901,TM162,MT162,MT162s,4,0,"Grito desgarrador que inflige daño al objetivo.",3,0,0,HYPERVOICE
+902,TM163,MT163,MT163s,4,0,"Lanza contra el objetivo asquerosa basura. Puede envenenar al objetivo.",3,0,0,GUNKSHOT
+903,TM164,MT164,MT164s,4,0,"Lanza una trampa de púas tóxicas a los pies del objetivo. El veneno afecta a los Pokémon que entran.",3,0,0,TOXICSPIKES
+904,TM165,MT165,MT165s,4,0,"Grácil gesto que asesta un golpe tremendo al objetivo y puede hacerlo retroceder.",3,0,0,HEARTSTAMP
+905,TM166,MT166,MT166s,4,0,"Ataque prehistórico que puede subir todas las características.",3,0,0,ANCIENTPOWER
+906,TM167,MT167,MT167s,4,0,"Ataca con un rayo de luz que centellea como si lo formaran miles de joyas.",3,0,0,POWERGEM
+907,TM168,MT168,MT168s,4,0,"El usuario dedica el primer turno a aumentar su Ataque Especial acumulando energía cósmica y lanza su ofensiva contra el objetivo en el segundo.",3,0,0,METEORBEAM
+908,TM169,MT169,MT169s,4,0,"Fortalece el cuerpo como si fuera hierro y sube mucho la Defensa.",3,0,0,IRONDEFENSE
+909,TM170,MT170,MT170s,4,0,"Tras atacar, el usuario da paso a toda prisa a otro Pokémon del equipo.",3,0,0,FLIPTURN
+910,TM171,MT171,MT171s,4,0,"El usuario se envuelve en agua y embiste contra el objetivo, pero también se hiere seriamente a sí mismo.",3,0,0,WAVECRASH
+911,TM172,MT172,MT172s,4,0,"Lanza una gran masa de agua a presión para atacar.",3,0,0,HYDROPUMP
+912,TM173,MT173,MT173s,4,0,"Un manto de agua cubre al Pokémon que lo usa. Recupera algunos PS en cada turno.",3,0,0,AQUARING
+913,CAMISAAZUL,Camisa azul,Camisas azules,1,200,"Su pasion aumenta la posibilidad que tiene el Pokemon que lo lleva de conseguir un golpe critico.",0,0,0,
+914,CAMISAROJA,Camisa roja,Camisas rojas,1,1000,"camisa que potencia las Defensas del PokÃ©mon que lo lleva, pero le impide lanzar ataques de estado.",0,0,0,
+915,CAMISAAMARILLA,Camisa amarilla,Camisas Amarillas,1,200,"Si el portador es alcanzado por un ataque fÃ­sico, el agresor tambiÃ©n recibe daÃ±o.",0,0,0,
+916,PLUMAESMERALDA,Pluma Cerulia,Plumas Cerulia,1,100,"Puede hacer retroceder al enemigo cuando el PokÃ©mon que la lleva le hiera.",0,0,0,
+917,PLUMASBERMILLON,Plumas Bermillon,Plumas Bermillon,1,200,"Potencia un movimiento que se use de forma consecutiva. Pero el efecto se pierde si se emplea otro movimiento.",0,0,0,
+918,PAESPINA,PA Espina,PA Espinas,4,0,"Un gen que permite que Austreel aprenda un ataque extinto.",4,0,0,ESPINAANCESTRAL
+919,PACUPULA,PA Cupula,PA Cupulas,4,0,"Un gen que permite que Thundoatix aprenda un ataque extinto.",4,0,0,CUPULAANCESTRAL
+920,PAPUNETAZO,PA Puñetazo,PA Puñetazos,4,0,"Un gen que permite que Hefatsyro aprenda un ataque extinto.",4,0,0,PUNETAZOANCESTRAL
+921,PAMITAD,PA Mitad,PA Mitades,4,0,"Un gen que permite que Extindilo aprenda un ataque extinto.",4,0,0,MITADANCESTRAL
+922,PAGANCHO,PA Gancho,PA Ganchos,4,0,"Un gen que permite que Vermithief aprenda un ataque extinto.",4,0,0,GANCHOANCESTRAL
+923,PAFLORECIMIENTO,PA Florecimiento,PA Florecimiento,4,0,"Un gen que permite que Thynatch aprenda un ataque extinto.",4,0,0,FLORECIMIENTOANCESTRAL
+924,PADANZA,PA Danza,PA Danzas,4,0,"Un gen que permite que Danceigo aprenda un ataque extinto.",4,0,0,DANZAANCESTRAL
+925,PABANDERA,PA Bandera,PA Banderas,4,0,"Un gen que permite que Flamalina aprenda un ataque extinto.",4,0,0,BANDERAANCESTRAL
+926,PACAÑON,PA Cañon,PA Cañones,4,0,"Un gen que permite que pyxcrosita aprenda un ataque extinto.",4,0,0,CAÑONANCESTRAL
+927,PASENTIDO,PA Sentido,PA sentidos,4,0,"Un gen que permite que Senbaled o un Senbathief aprenda un ataque extinto.",4,0,0,SENTIDOANCESTRAL
+928,PAEGIDA,PA Egida,PA Egidas,4,0,"Un gen que permite que Speartan aprenda un ataque extinto.",4,0,0,EGIDAANCESTRAL
+929,PALANZA,PA Lanza,PA Lanzas,4,0,"Un gen que permite que Fimater aprenda un ataque extinto.",4,0,0,LANZAANCESTRAL
+930,PAESTILO,PA Estilo,PA Estilos,4,0,"Un gen que permite que Thangion aprenda un ataque extinto.",4,0,0,ESTILOANCESTRAL
+931,PAREINO,PA Reino,PA Reinos,4,0,"Un gen que permite que Fiengal aprenda un ataque extinto.",4,0,0,REINOANCESTRAL
+932,PAPRIMAVERA,PA Primavera,PA Primaveras,4,0,"Un gen que permite que Jacartina aprenda un ataque extinto.",4,0,0,PRIMAVERAANCESTRAL
+933,PAESGRIMA,PA Esgrima,PA Esgrimas,4,0,"Un gen que permite que Esmaguin aprenda un ataque extinto.",4,0,0,ESGRIMAANCESTRAL
+934,PAVISOR,PA Visor,PA Visores,4,0,"Un gen que permite que Vespot aprenda un ataque extinto.",4,0,0,VISORANCESTRAL
+935,PAMELLIZO,PA Mellizo,PA Mellizos,4,0,"Un gen que permite que Glatherix aprenda un ataque extinto.",4,0,0,MELLIZOANCESTRAL
+936,PAGEMELO,PA  Gemelo,PA  Gemelo,4,0,"Un gen que permite que Basiscale aprenda un ataque extinto.",4,0,0,GEMELOANCESTRAL
+937,PAARGAVIESO,PA  Argavieso,PA  Argaviesos,4,0,"Un gen que permite que Cervimoor aprenda un ataque extinto.",4,0,0,ARGAVIESOANCESTRAL
+938,PAAROMATERAPIA,PA  Aromaterapia,PA  Aromaterapias,4,0,"Un gen que permite que Tanlarina aprenda un ataque extinto.",4,0,0,AROMATERAPIAANCESTRAL
+939,PAFOTON,PA Foton,PA Fotones,4,0,"Un gen que permite que Driftle o Mistella aprenda un ataque extinto.",4,0,0,FOTONANCESTRAL
+940,PAESCAMA,PA Escama,PA Escamas,4,0,"loreipsum",4,0,0,ESCAMAANCESTRAL
+941,PAPLACA,PA Placa,PA Placas,4,0,"lore ipsum",4,0,0,PLACAANCESTRAL

@@ -190,3 +190,25 @@ Type2=WATER
 BaseStats=95,112,77,94,52,70
 Abilities=FLAMEBODY
 HiddenAbility=GALEWINGS,SWIFTSWIM
+
+#------------------------------ CERVIMOOR -------------------------------------
+[CERVIMOOR,1]
+# Ancestral
+Type2=DRAGON
+BaseStats=80,129,85,151,50,85
+Abilities=VOLTABSORB
+HiddenAbility=
+
+
+#------------------------------ TERAPAGOS -------------------------------------
+[TERAPAGOS,1]
+# Forma Teracristal
+BaseStats=95,95,110,85,105,110
+Abilities=TERASHELL
+HiddenAbility=
+
+[TERAPAGOS,2]
+# Forma Astral
+BaseStats=160,105,110,85,130,110
+Abilities=TERAFORMZERO
+HiddenAbility=
